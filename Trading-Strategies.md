@@ -14,7 +14,20 @@ RSI < 30 = Oversold
 30<= RSI <=50 = Moderate Bullish trend
 70 >= RSI >=50 = Moderate Bearish trend
 50>= RSI >=30 = Strong Bearish trend
-If RSI is above 70, the probability of uptrend is less so long positions can be squared off.
+If RSI is above 70, the probability of uptrend is less so long positions can be squared off. The direction and slope indicates the merket is bearish or bullish.
 
+### Stochastic Oscillator : This is another movement indicator used to identify trend reversal. 
+1. Calculate K which is for a time period typically 14 days but can be set as per need.
+    k = ((current close - lowest low in K periods)/(highest high in k periods - lowest low in k periods)) * 100
+   IT is represented as K line and it is more sensitive to price movement and values lies between 0 and 100.
+2. Calculate D = Simple moving average of K for a time period and typically it is 3. It smoooths out K line and it is called as signal line. Its a smooth view of stochastic oscillator. 
+IT is used to potentially identify the trend reversal and overbrought and oversold.
+When K or D rises aboce 80 it is overbought and its condition to sell asset.
+When L or D is below 20 then it is oversold and is good condition to buy.
+Divergence is when stochastic oscilator diagrees with price movement. There are two divergence:
+Bullish Divergence : When price movement is lower low but SO is higher low. Means price movement going down with slow pace and it can be a bullish reversal.
+Bearish Divergence: When Price movement is higher high but SO is lower high suggesting the upward trend is slowing down and it can be bearish.
+ 
 
+  
   
