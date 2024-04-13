@@ -9,3 +9,9 @@ This 2 can be configured typically between 1.9 to 2.2.
 Used to identify volatility and trend reversal. When the prices are near upper band, then the asset may be overbought, indicating possibility of reversal or pullback. Same time if the price is near lower band then asset might be oversold, indicating possibility of upward reversal.
 Identify potential entry or exit points. When the band contracts, that is called as volatility squeezes. That may preced with significant price movement.
 Traders may look for breakouts or breakdown when price exists the band. Bollinger bands are used with other indicators to identify signals. 
+
+## Average True Range:
+ATR = (Previous ATR * (n-1) + TR)/n
+n -> number of candels or periods
+TR -> True range
+TR for today = Gretest of [ (todays high - todays low) or absolute value of (todays high - yesterdays close) or   absolute value of (todays low - yesterdays close)] 
