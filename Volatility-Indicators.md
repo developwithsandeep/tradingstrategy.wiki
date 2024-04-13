@@ -5,7 +5,7 @@ Volatility indicators represents degree or price fluctuations in the market.How 
 3. upper band = moving average + (2* standard deviation)
 4. lower band = moving average - (2* standard deviation)  
 This 2 can be configured typically between 1.9 to 2.2.
-### ## Interpretation:
+### Interpretation:
 Used to identify volatility and trend reversal. When the prices are near upper band, then the asset may be overbought, indicating possibility of reversal or pullback. Same time if the price is near lower band then asset might be oversold, indicating possibility of upward reversal.
 Identify potential entry or exit points. When the band contracts, that is called as volatility squeezes. That may preced with significant price movement.
 Traders may look for breakouts or breakdown when price exists the band. Bollinger bands are used with other indicators to identify signals. 
