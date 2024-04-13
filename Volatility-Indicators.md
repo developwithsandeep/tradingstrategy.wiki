@@ -15,3 +15,6 @@ ATR = (Previous ATR * (n-1) + TR)/n
 n -> number of candels or periods
 TR -> True range
 TR for today = Gretest of [ (todays high - todays low) or absolute value of (todays high - yesterdays close) or   absolute value of (todays low - yesterdays close)] 
+### Interpretation:
+High ATR represents high volatility and low ATR represents low volatility. Traders use this indicator to represent how much the asset moved in given time   frame (magnitude). They use it to set stoploss. Lower ATR represents lower volatility so stop loss is set near to current position. If the ATR is high then shouls not set stop loss near to your position because that will reach soon.
+For example if ATR is $2 then trader might set the stop loss $2 below the entry point    
