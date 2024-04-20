@@ -1,5 +1,8 @@
-#Trading Strategy Components:
-Trend Indentification and position filtering : Need to identify market trend for not to baite against it
+# Trading Strategy Components:
+## Trend Indentification and position filtering : 
+Identify the indicator reprenenting trend like MA or VWAP
+Methods for trend detection like MA slope (threshold of slope). Check alignment of 3 WA windows and validate the trend by relating position of candels with respect to MA
+Confirm the trend direction using ADX (ADX > 25 signals developing trend and > 40 is strong trend)  
 Strategic Entry Point
 Intelligent Exit Strategy
 Manage risk and position size
