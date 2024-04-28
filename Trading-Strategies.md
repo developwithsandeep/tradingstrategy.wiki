@@ -36,5 +36,9 @@ On Balance Volume (OBV) Indicator:
      OBV = previous day OBV + 0
  3. if current days closing price < previous days closing price 
      OBV = previous day OBV - current days trading volume  
-
+Divergence signals for example, if prices are going up and OBV is going down, that represents weakening of buying interest representing trend reversal.
+Accumulation : persistent increase in OBV represents accumulation (buying pressure) which might be associated with upward price movement.
+Distribution: persistent decrease in OBV represents distribution (selling pressure) which might be associated with downward price movement.
+Volume preced price movement. Increse in volume often precedes change in price direction.
+OBV indicates trend , reversal or breakout.   
   
