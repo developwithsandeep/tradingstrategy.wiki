@@ -28,6 +28,13 @@ Divergence is when stochastic oscilator diagrees with price movement. There are 
 Bullish Divergence : When price movement is lower low but SO is higher low. Means price movement going down with slow pace and it can be a bullish reversal.
 Bearish Divergence: When Price movement is higher high but SO is lower high suggesting the upward trend is slowing down and it can be bearish.
  
+## Volume Indicator: Volume indicators represents trend or reversal of trend in the market. High volumes of trading suggest many traders are entering or exiting the market. This is coupled with high liquidity in the market. 
+On Balance Volume (OBV) Indicator: 
+ 1. if current days closing price > previous days closing price 
+     OBV = previous day OBV + current days trading volume  
+ 2. if current days closing price = previous days closing price 
+     OBV = previous day OBV + 0
+ 3. if current days closing price < previous days closing price 
+     OBV = previous day OBV - current days trading volume  
 
-  
   
