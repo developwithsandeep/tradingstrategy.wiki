@@ -29,7 +29,7 @@ Bullish Divergence : When price movement is lower low but SO is higher low. Mean
 Bearish Divergence: When Price movement is higher high but SO is lower high suggesting the upward trend is slowing down and it can be bearish.
  
 ## Volume Indicator: Volume indicators represents trend or reversal of trend in the market. High volumes of trading suggest many traders are entering or exiting the market. This is coupled with high liquidity in the market. 
-On Balance Volume (OBV) Indicator: 
+### On Balance Volume (OBV) Indicator: 
  1. if current days closing price > previous days closing price 
      OBV = previous day OBV + current days trading volume  
  2. if current days closing price = previous days closing price 
@@ -41,4 +41,18 @@ Accumulation : persistent increase in OBV represents accumulation (buying pressu
 Distribution: persistent decrease in OBV represents distribution (selling pressure) which might be associated with downward price movement.
 Volume preced price movement. Increse in volume often precedes change in price direction.
 OBV indicates trend , reversal or breakout.   
+
+Chaikin Money Flow (CMF) : It combines volume and price data to identify buying and selling pressure and reversal.
+Money Flow Multiflier MFM = [(close-low) - (high-close)]/(high-low)
+Money Flow Volume MFV = MFM * volume
+Accumulation/Distribution line ADL = ADL Previous + MFV Current
+CFM = ADL/Volume
+CFM > 0 indicates buying pressure suggesting potential bullish trend 
+CFM < 0 indicates selling pressure suggesting potential bearish trend 
+Trend Confirmation : 
+   Rising CMF during uptrend confirms the strength of upward price movement. Regression line of CMF with moving average can be used in strategy.
+   Falling CMF during downtrend confirms the strength of downward price movement.
+Divergance Signal : Divergence between price movement and CMF can signal potential reversal. If prices are rising but CMF is failing indicates weaking of buying and potential reversal trend.
+
+
   
